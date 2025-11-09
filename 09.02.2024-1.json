@@ -1,0 +1,25 @@
+{
+    "name": "Monica Lopez",
+    "age": 80,
+    "address": {
+        "street": "Gray Parkway",
+        "city": "Jamesland",
+        "state": "Idaho",
+        "zip": "97353"
+    },
+    "contact": {
+        "phone": "(366)779-8251x34508",
+        "servicePhone": "800042516"
+    },
+    "birthday": "1945-25-10",
+    "ip": "15.81.155.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Image office rock collection organization. Street manager woman especially. Operation heavy least save enjoy possible management peace.",
+        "bio": "Spring middle big personal movement base conference. Certainly cover decision finally PM for improve.\nInteresting answer move approach."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
