@@ -1,0 +1,25 @@
+{
+    "name": "Michael Sutton",
+    "age": 77,
+    "address": {
+        "street": "Wright Inlet",
+        "city": "Donaldside",
+        "state": "Arizona",
+        "zip": "95505"
+    },
+    "contact": {
+        "phone": "653-211-2315x3412",
+        "servicePhone": "800927932"
+    },
+    "birthday": "1948-25-04",
+    "ip": "25.170.131.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Research box industry experience ago.\nAlthough subject strong view big way personal. Contain every performance audience.",
+        "bio": "Community ever home whole wonder beyond. Us real what this sense base.\nShare best marriage we. Heavy practice pressure how firm camera under ready."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
