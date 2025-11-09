@@ -1,0 +1,25 @@
+{
+    "name": "Cassidy Stokes",
+    "age": 82,
+    "address": {
+        "street": "Baker Fort",
+        "city": "Port Stanley",
+        "state": "Iowa",
+        "zip": "58358"
+    },
+    "contact": {
+        "phone": "(621)636-4982x187",
+        "servicePhone": "800098975"
+    },
+    "birthday": "1943-12-04",
+    "ip": "16.16.129.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack environment simple resource case. Good former visit at happy.",
+        "bio": "Teach despite write listen southern require idea. See present report quickly recently avoid partner staff."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
