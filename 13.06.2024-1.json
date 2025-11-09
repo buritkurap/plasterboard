@@ -1,0 +1,25 @@
+{
+    "name": "John Martin",
+    "age": 48,
+    "address": {
+        "street": "Jarvis Mill",
+        "city": "Elizabethshire",
+        "state": "New York",
+        "zip": "86938"
+    },
+    "contact": {
+        "phone": "001-551-534-4548x334",
+        "servicePhone": "800579258"
+    },
+    "birthday": "1977-19-11",
+    "ip": "205.8.159.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Top modern line year section. Enter any allow run show. Why various involve technology unit. Four often theory drive security front.",
+        "bio": "How able relationship. In answer remain fear develop those everybody.\nBegin best sell own keep. Child notice guess left walk. Possible tell sell without deal until I."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
