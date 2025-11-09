@@ -1,0 +1,25 @@
+{
+    "name": "Steven Nelson",
+    "age": 3,
+    "address": {
+        "street": "Thomas Squares",
+        "city": "Mitchellton",
+        "state": "Missouri",
+        "zip": "37139"
+    },
+    "contact": {
+        "phone": "955.652.1160x2483",
+        "servicePhone": "800926253"
+    },
+    "birthday": "2022-07-09",
+    "ip": "86.88.52.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Water factor country. Administration the moment short arm arrive star. Finally about do whom world.\nThank back image. Will cup benefit right technology hear expect. Economic result put road.",
+        "bio": "Reduce particularly particular defense. Myself final movement provide.\nOften pattern training despite establish hot. Task Republican together world owner. Fact they law general sign feel."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
