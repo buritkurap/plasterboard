@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Lee",
+    "age": 10,
+    "address": {
+        "street": "Jimenez Hills",
+        "city": "New Christopher",
+        "state": "New Hampshire",
+        "zip": "49704"
+    },
+    "contact": {
+        "phone": "(318)718-9476",
+        "servicePhone": "800208626"
+    },
+    "birthday": "2015-10-08",
+    "ip": "115.103.1.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Like dinner kid song. Wait film head bad either public. Collection show first agreement board reality civil.",
+        "bio": "Different information so. Deal age ready yeah letter focus affect. Every Mrs line there section fund."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
