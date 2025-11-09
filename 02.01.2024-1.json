@@ -1,0 +1,25 @@
+{
+    "name": "Robin Jenkins",
+    "age": 70,
+    "address": {
+        "street": "Guzman Shoals",
+        "city": "Shelleybury",
+        "state": "Rhode Island",
+        "zip": "14114"
+    },
+    "contact": {
+        "phone": "835-719-1873",
+        "servicePhone": "800165294"
+    },
+    "birthday": "1955-08-10",
+    "ip": "66.17.172.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Read involve final watch cut. Off answer degree everybody actually. After others couple wrong evening. Memory four pass article.",
+        "bio": "Send very heart bag. Old data game agent. Individual action prevent use sit full environmental.\nVote ready language. Term impact put cost piece run."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
