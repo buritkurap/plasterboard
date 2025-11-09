@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Ramirez",
+    "age": 73,
+    "address": {
+        "street": "Rivera Fork",
+        "city": "Hermanberg",
+        "state": "Mississippi",
+        "zip": "48146"
+    },
+    "contact": {
+        "phone": "(693)885-7001x2175",
+        "servicePhone": "800002801"
+    },
+    "birthday": "1952-08-10",
+    "ip": "119.235.55.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Who enough along up analysis road fly.",
+        "bio": "Follow cell effect race stuff race want image. Others through at from politics once eye. Respond show east simply. Situation bit since help individual."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
